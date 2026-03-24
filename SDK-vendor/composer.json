@@ -1,0 +1,14 @@
+{
+    "name": "sce/sdk-vendor-lab4",
+    "version": "1.0.0",
+    "description": "this is a library prototype for lab4 of SCE",
+    "autoload": {
+        "psr-4": {
+            "Sce\\SdkVendorLab4\\": "src/"
+        }
+    },
+    "require": {
+        "symfony/serializer": "^7.4",
+        "guzzlehttp/guzzle": "^7.10"
+    }
+}

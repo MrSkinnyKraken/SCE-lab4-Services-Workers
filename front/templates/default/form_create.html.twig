@@ -1,0 +1,15 @@
+{% extends 'base.html.twig' %}
+
+{% block body %}
+    <div class="container mt-5">
+        <h1>Nuevo Coche</h1>
+        {# El action apunta al metodo de procesamiento #}
+        <form action="{{ path('car_create_process') }}" method="POST">
+            <div class="mb-3">
+                <label class="form-label">Nombre del vehículo:</label>
+                <input type="text" name="car_name" class="form-control" required>
+            </div>
+            <button type="submit" class="btn btn-primary">Enviar datos al Back-End</button>
+        </form>
+    </div>
+{% endblock %}
